@@ -11,6 +11,7 @@ I am a passionate developer who loves building impactful applications and solvin
 * ✉️ Contact me at **syed.muhammad.afnan.hussain.off@gmail.com**
 * 🧠 Currently learning **HTML5 CSS and JS**
 * 🤝 Open to collaborating on **Video Editing and Photo Editing Projects**
+* 🏫 Currently Studying in **Arfa Karim**
 
 ---
 
